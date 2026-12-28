@@ -1,6 +1,6 @@
 # DSK-Flow
 
-Unpaired all-in-one image restoration for haze, rain, and snow. Powered by Stability AI.
+Unpaired all-in-one image restoration for haze, rain, and snow.
 
 ## Install
 
